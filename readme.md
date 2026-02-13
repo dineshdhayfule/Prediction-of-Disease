@@ -120,5 +120,5 @@ classification algorithms to achieve high prediction accuracy.
 
 ## Author
 
-- dineshdhayfule - Contact Gmail [dinesh71828@gmail.com]()
+- dineshdhayfule - Contact Gmail [dineshdhayfule@gmail.com]()
 
